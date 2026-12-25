@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import GalleryGrid from '../components/GalleryGrid.astro';
-import { pexelsProfile } from '../data/gallery';
+import { pexelsProfile, abroadGalleries } from '../data/gallery';
 ---
 <Base title="Gallery" description="Photographs: places, light, and small moments.">
   <section class="wrap page-head">
@@ -9,6 +9,9 @@ import { pexelsProfile } from '../data/gallery';
     <h1>Through my <span class="mark">lens.</span></h1>
     <p class="muted lede">Places, light, and small moments, collected between building things.</p>
     <p class="gear eyebrow">Mostly shot on a Lumix GX85, with a few from a Pixel 8 and a Xiaomi 12 Lite.</p>
+    <a class="btn abroad" href={abroadGalleries} target="_blank" rel="noopener noreferrer">
+      Walk through my semester in Porto <span aria-hidden="true">↗</span>
+    </a>
   </section>
   <section class="wrap section body">
     <GalleryGrid />
@@ -23,6 +26,7 @@ import { pexelsProfile } from '../data/gallery';
   .page-head h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); line-height: 1.12; margin-top: 16px; }
   .lede { max-width: 46ch; font-size: 1.1rem; margin-top: 24px; }
   .gear { margin: 12px 0 0; text-transform: none; letter-spacing: 0.02em; }
+  .abroad { margin-top: 28px; }
   .body { padding-top: 56px; }
   .credit { text-align: center; margin: 32px 0 0; }
 </style>

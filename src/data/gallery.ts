@@ -4,6 +4,8 @@
 // w/h cukup perbandingannya saja (3:2 -> 3, 2; 4:3 -> 4, 3).
 
 export const pexelsProfile = 'https://www.pexels.com/@dwiky-alfira-3834505/';
+// Galeri terpisah: foto semester exchange di Porto (repo abroad-galleries).
+export const abroadGalleries = 'https://dwikyalfira.github.io/abroad-galleries/';
 
 export type Photo = {
   id: string;
